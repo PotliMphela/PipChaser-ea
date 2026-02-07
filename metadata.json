@@ -1,0 +1,7 @@
+{
+  "name": "PIPCHASER EA",
+  "description": "A comprehensive control platform for MT4/MT5 robots, managing hosters, license keys, and API-driven trading commands.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
